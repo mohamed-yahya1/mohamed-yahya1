@@ -18,15 +18,6 @@
 
 <img src="skills.svg" width="100%" alt="Tech stack"/>
 
-</div>
-
-<br>
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamed-yahya1&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-yahya1&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Top languages"/>
-
 <br><br>
 
 <img src="https://raw.githubusercontent.com/mohamed-yahya1/mohamed-yahya1/output/github-snake-dark.svg" width="100%" alt="Contribution snake"/>
