@@ -2,7 +2,7 @@
 
 <img src="banner.svg" width="100%" alt="Mohamed Mahmoud - Full-Stack .NET Developer"/>
 
-<a href="www.linkedin.com/in/mohamed-mahmoud-807ab2266"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/mohamed-mahmoud-807ab2266"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:mohamed.m.yahya12@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/mohamed-yahya1?tab=repositories"><img src="https://img.shields.io/badge/Repositories-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 
