@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Mohamed Mahmoud - Full-Stack .NET Developer"/>
+<img src="banner.svg" width="100%" alt="Mohamed Mahmoud - Full-Stack .NET Developer"/>
 
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -12,11 +12,11 @@
 
 <br><br>
 
-<img src="assets/terminal.svg" width="85%" alt="developer.cpp"/>
+<img src="terminal.svg" width="85%" alt="developer.cpp"/>
 
 <br><br>
 
-<img src="assets/skills.svg" width="100%" alt="Tech stack"/>
+<img src="skills.svg" width="100%" alt="Tech stack"/>
 
 </div>
 
@@ -31,6 +31,6 @@
 
 <img src="https://raw.githubusercontent.com/mohamed-yahya1/mohamed-yahya1/output/github-snake-dark.svg" width="100%" alt="Contribution snake"/>
 
-<img src="assets/footer.svg" width="100%" alt=""/>
+<img src="footer.svg" width="100%" alt=""/>
 
 </div>
