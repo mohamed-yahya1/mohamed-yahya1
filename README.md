@@ -1,48 +1,27 @@
-<table>
-<tr>
-<td width="200"><img src="assets/face.svg" width="200" alt="pixel portrait"/></td>
-<td><img src="assets/banner.svg" width="480" alt="MOHAMED"/><br/>
-<b>Full stack developer who builds ______</b><br/>
-<sub>📍 Asyut, Egypt</sub></td>
-</tr>
-</table>
+<div align="center">
 
-### 🟥 about &nbsp;`git log --graph`
+<img src="banner.svg" width="100%" alt="Mohamed Mahmoud - Full-Stack .NET Developer"/>
 
-```bash
-* a1b2c3d (HEAD -> main) shipping ______, a ______-driven site for ______
-* e4f5a6b learning ______ for ______
-* 7c8d9e0 built ______ in my first week of the year
-* 1f2a3b4 started building ______ every ______
-* 5d6e7f8 init: developer, Asyut, Egypt
-```
+<a href="https://www.linkedin.com/in/mohamed-mahmoud-807ab2266"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:mohamed.m.yahya12@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/mohamed-yahya1?tab=repositories"><img src="https://img.shields.io/badge/Repositories-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 
-### 🟥 stack &nbsp;`ls ~/stack | wc -l`
+<br><br>
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,git,github&theme=dark" alt="stack"/>
+<sub>I build practical software with .NET and C++, and I'm growing in AI and cybersecurity.</sub>
 
-### 🟥 stats
+<br><br>
 
-<img src="assets/stats.svg" alt="stats" height="240"/> <img src="assets/languages.svg" alt="languages" height="195"/>
+<img src="terminal.svg" width="85%" alt="developer.cpp"/>
 
-### 🟥 streak
+<br><br>
 
-<img src="assets/streak.svg" alt="streak"/>
+<img src="skills.svg" width="100%" alt="Tech stack"/>
 
-### 🟥 projects &nbsp;`gh repo list --pinned`
+<br><br>
 
-| repo | what it does | stack |
-|---|---|---|
-| [project-one](https://github.com/mohamed-yahya1/project-one) | one line about it | `JavaScript` |
-| [project-two](https://github.com/mohamed-yahya1/project-two) | one line about it | `Python` |
-| [project-three](https://github.com/mohamed-yahya1/project-three) | one line about it | `TypeScript` |
+<img src="https://raw.githubusercontent.com/mohamed-yahya1/mohamed-yahya1/output/github-snake-dark.svg" width="100%" alt="Contribution snake"/>
 
-### 🟥 contact
+<img src="footer.svg" width="100%" alt=""/>
 
-[![Instagram](https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=ff4d4d)](https://instagram.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ff4d4d)](https://github.com/mohamed-yahya1)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=ff4d4d)](https://linkedin.com/)
-
-```bash
-$ git push origin main
-```
+</div>
