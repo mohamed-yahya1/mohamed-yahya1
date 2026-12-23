@@ -1,18 +1,129 @@
 {
   "username": "mohamed-yahya1",
-  "name": "Mohamed Mahmoud",
-  "headline": "Full-Stack Web Developer · React · C#/.NET · SQL Server",
+  "shortName": "MOHAMED",
+  "role": "Full-stack web developer: React, C#/.NET, SQL Server, Python",
   "location": "Egypt",
-  "summary": "I build web applications end to end: React interfaces, C#/.NET back ends and SQL databases. I also work with Python and have an interest in networking.",
-  "skills": {
-    "Frontend": ["React", "JavaScript", "HTML5", "CSS"],
-    "Backend": ["C#", ".NET", "Python"],
-    "Databases": ["SQL Server", "MySQL"],
-    "Other": ["Networking"]
-  },
-  "links": {
-    "LinkedIn": "https://www.linkedin.com/in/mohamed-mahmoud-807ab2266",
-    "Email": "mailto:mohamed.m.yahya12@gmail.com",
-    "GitHub": "https://github.com/mohamed-yahya1"
+  "photo": "",
+  "about": [
+    {
+      "message": "feat: build full-stack web apps with React",
+      "when": "today"
+    },
+    {
+      "message": "learn: SQL Server, Python libraries and networking",
+      "when": "this week"
+    },
+    {
+      "message": "TODO: write what you shipped last month",
+      "when": "last month"
+    },
+    {
+      "message": "init: first line of code",
+      "when": "20XX"
+    }
+  ],
+  "stack": [
+    "React",
+    "JavaScript",
+    "HTML5",
+    "CSS",
+    "C#",
+    ".NET",
+    "SQL Server",
+    "MySQL",
+    "Python",
+    "Networking"
+  ],
+  "projects": [
+    {
+      "name": "TODO-repo-1",
+      "url": "https://github.com/mohamed-yahya1",
+      "description": "TODO: one sentence about this repo.",
+      "language": "JavaScript",
+      "tags": [
+        "todo",
+        "edit-config"
+      ]
+    },
+    {
+      "name": "TODO-repo-2",
+      "url": "https://github.com/mohamed-yahya1",
+      "description": "TODO: one sentence about this repo.",
+      "language": "JavaScript",
+      "tags": [
+        "todo",
+        "edit-config"
+      ]
+    },
+    {
+      "name": "TODO-repo-3",
+      "url": "https://github.com/mohamed-yahya1",
+      "description": "TODO: one sentence about this repo.",
+      "language": "Python",
+      "tags": [
+        "todo",
+        "edit-config"
+      ]
+    },
+    {
+      "name": "TODO-repo-4",
+      "url": "https://github.com/mohamed-yahya1",
+      "description": "TODO: one sentence about this repo.",
+      "language": "JavaScript",
+      "tags": [
+        "todo",
+        "edit-config"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/m.mahmoud4671",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/mohamed-yahya1",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/mohamed-mahmoud-807ab2266",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:mohamed.m.yahya12@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "palette": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "levels": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "levels": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
   }
 }
