@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/stats-dark.svg"><img src="profile/animated/stats-light.svg" alt="GitHub stats: 918 contributions, 37 repos, 17d longest streak" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/stats-dark.svg"><img src="profile/animated/stats-light.svg" alt="GitHub stats: 918 contributions, 37 repos, 14d longest streak" width="49%"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/languages-dark.svg"><img src="profile/animated/languages-light.svg" alt="Top public languages breakdown" width="49%"></picture>
 </p>
 
