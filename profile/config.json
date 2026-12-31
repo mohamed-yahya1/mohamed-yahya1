@@ -1,78 +1,85 @@
 {
   "username": "mohamed-yahya1",
   "shortName": "MOHAMED",
-  "role": "Full-stack web developer: React, C#/.NET, SQL Server, Python",
+  "role": "Computer Science Student · Full-Stack Developer · AI Enthusiast",
   "location": "Egypt",
   "photo": "",
   "about": [
     {
-      "message": "feat: build full-stack web apps with React",
+      "message": "feat: build full-stack web apps with React & C#/.NET",
       "when": "today"
     },
     {
-      "message": "learn: SQL Server, Python libraries and networking",
+      "message": "learn: AI, SQL Server, Python libraries & networking",
       "when": "this week"
     },
     {
-      "message": "TODO: write what you shipped last month",
-      "when": "last month"
+      "message": "ship: interactive UI components & animated loading pages",
+      "when": "recently"
     },
     {
       "message": "init: first line of code",
-      "when": "20XX"
+      "when": "2024"
     }
   ],
   "stack": [
     "React",
     "JavaScript",
+    "TypeScript",
     "HTML5",
-    "CSS",
+    "CSS3",
     "C#",
     ".NET",
     "SQL Server",
     "MySQL",
     "Python",
-    "Networking"
+    "C++",
+    "Networking",
+    "AI / ML"
   ],
   "projects": [
     {
-      "name": "TODO-repo-1",
-      "url": "https://github.com/mohamed-yahya1",
-      "description": "TODO: one sentence about this repo.",
-      "language": "JavaScript",
+      "name": "-Faculty-Data-Management-System-Project-C-",
+      "url": "https://github.com/mohamed-yahya1/-Faculty-Data-Management-System-Project-C-",
+      "description": "Student & course record management system built with C++.",
+      "language": "C++",
       "tags": [
-        "todo",
-        "edit-config"
+        "C++",
+        "OOP",
+        "CLI System"
       ]
     },
     {
-      "name": "TODO-repo-2",
-      "url": "https://github.com/mohamed-yahya1",
-      "description": "TODO: one sentence about this repo.",
-      "language": "JavaScript",
+      "name": "load-page",
+      "url": "https://github.com/mohamed-yahya1/load-page",
+      "description": "Modern interactive loading experience crafted with clean HTML & UI.",
+      "language": "HTML",
       "tags": [
-        "todo",
-        "edit-config"
+        "HTML5",
+        "Animation",
+        "UI"
       ]
     },
     {
-      "name": "TODO-repo-3",
-      "url": "https://github.com/mohamed-yahya1",
-      "description": "TODO: one sentence about this repo.",
-      "language": "Python",
+      "name": "fylo-data-storage",
+      "url": "https://github.com/mohamed-yahya1/fylo-data-storage",
+      "description": "Responsive dark-themed storage dashboard card with crisp CSS layout.",
+      "language": "CSS",
       "tags": [
-        "todo",
-        "edit-config"
+        "CSS3",
+        "Responsive",
+        "Design"
       ]
     },
     {
-      "name": "TODO-repo-4",
-      "url": "https://github.com/mohamed-yahya1",
-      "description": "TODO: one sentence about this repo.",
-      "language": "JavaScript",
+      "name": "Results-summary",
+      "url": "https://github.com/mohamed-yahya1/Results-summary",
+      "description": "Clean score summary component with vibrant gradients and layout.",
+      "language": "CSS",
       "tags": [
-        "todo",
-        "edit-config"
+        "CSS3",
+        "Frontend",
+        "Card UI"
       ]
     }
   ],
@@ -100,29 +107,29 @@
   ],
   "palette": {
     "light": {
-      "card": "#FBF3EC",
-      "border": "#EAD3CC",
-      "text": "#1E0B0C",
-      "muted": "#7A5E5A",
+      "card": "#FFF6F3",
+      "border": "#EFCFC9",
+      "text": "#1E0B0E",
+      "muted": "#6E5255",
       "levels": [
-        "#F1E2DD",
-        "#F7C6BF",
-        "#F08A80",
-        "#E1141A",
-        "#9A0B10"
+        "#F3E5E2",
+        "#F8C2BC",
+        "#F07F78",
+        "#D91432",
+        "#8F0A1D"
       ]
     },
     "dark": {
-      "card": "#140A0B",
-      "border": "#2E1A1C",
-      "text": "#FBF3EC",
-      "muted": "#A98F8B",
+      "card": "#0C0709",
+      "border": "#321A20",
+      "text": "#FFF4F2",
+      "muted": "#B59A9E",
       "levels": [
-        "#24100F",
-        "#5A0D12",
-        "#9A1218",
-        "#E1141A",
-        "#FF5A5E"
+        "#1E1216",
+        "#5E1120",
+        "#9E162B",
+        "#E11D3B",
+        "#FF5A73"
       ]
     }
   }
