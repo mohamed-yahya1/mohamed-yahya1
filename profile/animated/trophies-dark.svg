@@ -24,7 +24,7 @@
           <text x="48" y="63" text-anchor="middle" font-size="20">&#x26A1;</text>
           <text x="90" y="38" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="800" fill="#B59A9E" letter-spacing="1.2">CONTRIBS</text>
           <text x="90" y="69" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="28" font-weight="900" fill="#FF2E4D">S</text>
-          <text x="90" y="90" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#FFF4F2">914 / yr</text>
+          <text x="90" y="90" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#FFF4F2">917 / yr</text>
         </g>
         <g transform="translate(258,60)">
           <rect width="216" height="110" rx="16" fill="#1B0F13" stroke="#FFB800" stroke-opacity="0.45" stroke-width="1.4"/>
@@ -38,7 +38,7 @@
           <text x="48" y="63" text-anchor="middle" font-size="20">&#x1F525;</text>
           <text x="90" y="38" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="800" fill="#B59A9E" letter-spacing="1.2">STREAK</text>
           <text x="90" y="69" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="28" font-weight="900" fill="#FFB800">A+</text>
-          <text x="90" y="90" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#FFF4F2">14d best</text>
+          <text x="90" y="90" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#FFF4F2">17d best</text>
         </g>
         <g transform="translate(492,60)">
           <rect width="216" height="110" rx="16" fill="#1B0F13" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="1.4"/>
