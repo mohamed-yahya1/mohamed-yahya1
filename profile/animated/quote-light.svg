@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 106" width="1200" height="106" role="img" aria-label="Daily Developer Quote">
+  <defs>
+    <linearGradient id="qg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#D91432"/>
+    </linearGradient>
+    <style>
+      .qblink { animation: qb 1.1s steps(2, start) infinite; }
+      @keyframes qb { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+  <rect width="1200" height="106" rx="18" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="1198" height="104" rx="18" fill="none" stroke="#EFCFC9" stroke-width="1.5"/>
+  <rect x="20" y="20" width="5" height="66" rx="2.5" fill="url(#qg)"/>
+  <text x="44" y="40" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="800" fill="#0284C7" letter-spacing="1.8">&#x1F4A1; DAILY DEV QUOTE · DAY #365</text>
+  <text x="44" y="70" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="17.5" font-weight="700" fill="#1E0B0E">&#x201C;Make it work, make it right, make it fast.&#x201D;<tspan class="qblink" fill="#D91432"> _</tspan></text>
+  <text x="1172" y="70" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#6E5255">— Kent Beck</text>
+</svg>

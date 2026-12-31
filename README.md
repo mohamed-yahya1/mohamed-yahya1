@@ -18,7 +18,11 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/stack-dark.svg"><img src="profile/animated/stack-light.svg" alt="Animated tech stack marquee: React, JavaScript, TypeScript, HTML5, CSS3, C#, .NET, SQL Server, MySQL, Python, C++, Networking, AI/ML" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/stack-dark.svg"><img src="profile/animated/stack-light.svg" alt="Animated tech stack marquee" width="100%"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/roadmap-dark.svg"><img src="profile/animated/roadmap-light.svg" alt="Currently Building and Learning Roadmap" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -31,7 +35,15 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/contrib-dark.svg"><img src="profile/animated/contrib-light.svg" alt="Real animated contribution heatmap with snake orb — 914 contributions" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/trophies-dark.svg"><img src="profile/animated/trophies-light.svg" alt="Animated GitHub Trophy Case" width="100%"></picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohamed-yahya1/mohamed-yahya1/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohamed-yahya1/mohamed-yahya1/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/mohamed-yahya1/mohamed-yahya1/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -42,12 +54,16 @@
 
 <p align="center">
   <a href="https://github.com/mohamed-yahya1/-Faculty-Data-Management-System-Project-C-"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/project-1-dark.svg"><img src="profile/animated/project-1-light.svg" alt="Faculty Data Management" width="49%"></picture></a>
-  <a href="https://github.com/mohamed-yahya1/load-page"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/project-2-dark.svg"><img src="profile/animated/project-2-light.svg" alt="Load Page" width="49%"></picture></a>
+  <a href="https://order-summary-steel-gamma.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/project-2-dark.svg"><img src="profile/animated/project-2-light.svg" alt="Order Summary UI" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mohamed-yahya1/fylo-data-storage"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/project-3-dark.svg"><img src="profile/animated/project-3-light.svg" alt="Fylo Data Storage" width="49%"></picture></a>
-  <a href="https://github.com/mohamed-yahya1/Results-summary"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/project-4-dark.svg"><img src="profile/animated/project-4-light.svg" alt="Results Summary" width="49%"></picture></a>
+  <a href="https://github.com/mohamed-yahya1/load-page"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/project-3-dark.svg"><img src="profile/animated/project-3-light.svg" alt="Load Page" width="49%"></picture></a>
+  <a href="https://github.com/mohamed-yahya1/fylo-data-storage"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/project-4-dark.svg"><img src="profile/animated/project-4-light.svg" alt="Fylo Data Storage" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/quote-dark.svg"><img src="profile/animated/quote-light.svg" alt="Daily Developer Quote" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -61,14 +77,6 @@
   <a href="https://github.com/mohamed-yahya1"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/social-github-dark.svg"><img src="profile/animated/social-github-light.svg" alt="GitHub" width="23%"></picture></a>
   <a href="https://www.linkedin.com/in/mohamed-mahmoud-807ab2266"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/social-linkedin-dark.svg"><img src="profile/animated/social-linkedin-light.svg" alt="LinkedIn" width="23%"></picture></a>
   <a href="mailto:mohamed.m.yahya12@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/social-email-dark.svg"><img src="profile/animated/social-email-light.svg" alt="Email" width="23%"></picture></a>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohamed-yahya1/mohamed-yahya1/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohamed-yahya1/mohamed-yahya1/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/mohamed-yahya1/mohamed-yahya1/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
 </p>
 
 <p align="center">

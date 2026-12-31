@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 246" width="1200" height="246" role="img" aria-label="Currently Building and Learning Roadmap">
+  <defs>
+    <linearGradient id="rmg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#FF2E4D"/>
+      <stop offset="100%" stop-color="#FFB800"/>
+    </linearGradient>
+    <style>
+      .rbeam { stroke-dasharray: 200 2700; animation: rb 7.5s linear infinite; }
+      @keyframes rb { from { stroke-dashoffset: 2900; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <rect width="1200" height="246" rx="18" fill="#130A0D"/>
+  <rect x="1" y="1" width="1198" height="244" rx="18" fill="none" stroke="#321A20" stroke-width="1.5"/>
+  <rect class="rbeam" x="1" y="1" width="1198" height="244" rx="18" fill="none" stroke="url(#rmg)" stroke-width="2.2"/>
+  <text x="28" y="40" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="800" fill="#00F5A0" letter-spacing="1.8">&#x1F680; CURRENTLY BUILDING &amp; LEARNING</text>
+  <text x="1172" y="40" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#B59A9E">GOAL: OPEN SOURCE · INTERNSHIPS · FULL-STACK APPS</text>
+  
+        <g transform="translate(26,68)">
+          <rect width="562" height="72" rx="14" fill="#1B0F13" stroke="#321A20" stroke-width="1.2"/>
+          <circle cx="22" cy="24" r="5" fill="#00E5FF">
+            <animate attributeName="opacity" values="1;0.3;1" dur="1.9s" begin="0.00s" repeatCount="indefinite"/>
+          </circle>
+          <text x="36" y="29" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#FFF4F2">Full-Stack Web</text>
+          <rect x="448" y="13" width="90" height="22" rx="11" fill="#00E5FF" fill-opacity="0.16" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1"/>
+          <text x="493" y="28" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="800" fill="#00E5FF">SHIPPING</text>
+          <text x="26" y="48" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#B59A9E">React · JavaScript · TypeScript · Tailwind</text>
+          <text x="536" y="48" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="800" fill="#00E5FF">86%</text>
+          <rect x="26" y="55" width="510" height="8" rx="4" fill="#130A0D"/>
+          <rect x="26" y="55" width="0" height="8" rx="4" fill="#00E5FF">
+            <animate attributeName="width" values="0;438.6;438.6;0" keyTimes="0;0.26;0.88;1" dur="8s" begin="0.00s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+        <g transform="translate(612,68)">
+          <rect width="562" height="72" rx="14" fill="#1B0F13" stroke="#321A20" stroke-width="1.2"/>
+          <circle cx="22" cy="24" r="5" fill="#A855F7">
+            <animate attributeName="opacity" values="1;0.3;1" dur="1.9s" begin="0.25s" repeatCount="indefinite"/>
+          </circle>
+          <text x="36" y="29" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#FFF4F2">Backend &amp; Data</text>
+          <rect x="448" y="13" width="90" height="22" rx="11" fill="#A855F7" fill-opacity="0.16" stroke="#A855F7" stroke-opacity="0.55" stroke-width="1"/>
+          <text x="493" y="28" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="800" fill="#A855F7">BUILDING</text>
+          <text x="26" y="48" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#B59A9E">C# · .NET · SQL Server · MySQL</text>
+          <text x="536" y="48" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="800" fill="#A855F7">74%</text>
+          <rect x="26" y="55" width="510" height="8" rx="4" fill="#130A0D"/>
+          <rect x="26" y="55" width="0" height="8" rx="4" fill="#A855F7">
+            <animate attributeName="width" values="0;377.4;377.4;0" keyTimes="0;0.26;0.88;1" dur="8s" begin="0.30s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+        <g transform="translate(26,154)">
+          <rect width="562" height="72" rx="14" fill="#1B0F13" stroke="#321A20" stroke-width="1.2"/>
+          <circle cx="22" cy="24" r="5" fill="#00F5A0">
+            <animate attributeName="opacity" values="1;0.3;1" dur="1.9s" begin="0.50s" repeatCount="indefinite"/>
+          </circle>
+          <text x="36" y="29" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#FFF4F2">AI &amp; Python</text>
+          <rect x="448" y="13" width="90" height="22" rx="11" fill="#00F5A0" fill-opacity="0.16" stroke="#00F5A0" stroke-opacity="0.55" stroke-width="1"/>
+          <text x="493" y="28" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="800" fill="#00F5A0">EXPLORING</text>
+          <text x="26" y="48" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#B59A9E">Python Libraries · Automation · ML Basics</text>
+          <text x="536" y="48" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="800" fill="#00F5A0">62%</text>
+          <rect x="26" y="55" width="510" height="8" rx="4" fill="#130A0D"/>
+          <rect x="26" y="55" width="0" height="8" rx="4" fill="#00F5A0">
+            <animate attributeName="width" values="0;316.2;316.2;0" keyTimes="0;0.26;0.88;1" dur="8s" begin="0.60s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+        <g transform="translate(612,154)">
+          <rect width="562" height="72" rx="14" fill="#1B0F13" stroke="#321A20" stroke-width="1.2"/>
+          <circle cx="22" cy="24" r="5" fill="#FFB800">
+            <animate attributeName="opacity" values="1;0.3;1" dur="1.9s" begin="0.75s" repeatCount="indefinite"/>
+          </circle>
+          <text x="36" y="29" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#FFF4F2">CS Core</text>
+          <rect x="448" y="13" width="90" height="22" rx="11" fill="#FFB800" fill-opacity="0.16" stroke="#FFB800" stroke-opacity="0.55" stroke-width="1"/>
+          <text x="493" y="28" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="800" fill="#FFB800">GROWING</text>
+          <text x="26" y="48" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#B59A9E">C++ · Data Structures · Networking</text>
+          <text x="536" y="48" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="800" fill="#FFB800">79%</text>
+          <rect x="26" y="55" width="510" height="8" rx="4" fill="#130A0D"/>
+          <rect x="26" y="55" width="0" height="8" rx="4" fill="#FFB800">
+            <animate attributeName="width" values="0;402.9;402.9;0" keyTimes="0;0.26;0.88;1" dur="8s" begin="0.90s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+</svg>

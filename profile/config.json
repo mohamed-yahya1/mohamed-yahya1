@@ -50,6 +50,17 @@
       ]
     },
     {
+      "name": "order-summary",
+      "url": "https://github.com/mohamed-yahya1/order-summary",
+      "description": "Responsive checkout card deployed live on Vercel (https://order-summary-steel-gamma.vercel.app).",
+      "language": "CSS",
+      "tags": [
+        "CSS3",
+        "Responsive",
+        "Vercel"
+      ]
+    },
+    {
       "name": "load-page",
       "url": "https://github.com/mohamed-yahya1/load-page",
       "description": "Modern interactive loading experience crafted with clean HTML & UI.",
@@ -67,19 +78,8 @@
       "language": "CSS",
       "tags": [
         "CSS3",
-        "Responsive",
-        "Design"
-      ]
-    },
-    {
-      "name": "Results-summary",
-      "url": "https://github.com/mohamed-yahya1/Results-summary",
-      "description": "Clean score summary component with vibrant gradients and layout.",
-      "language": "CSS",
-      "tags": [
-        "CSS3",
-        "Frontend",
-        "Card UI"
+        "Layout",
+        "Dark UI"
       ]
     }
   ],
