@@ -1,19 +1,76 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" alt="MOHAMED: Full-stack web developer: React, C#/.NET, SQL Server, Python. Egypt" width="100%"></picture></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/hero-dark.svg"><img src="profile/animated/hero-light.svg" alt="Mohamed Mahmoud — Full-Stack Developer, CS Student & AI Enthusiast from Egypt" width="100%"></picture>
+</p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="About me as a git log: feat: build full-stack web apps with React; learn: SQL Server, Python libraries and networking; TODO: write what you shipped last month; init: first line of code" width="100%"></picture></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mohamed-yahya1&label=Profile%20Views&color=FF2E4D&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/mohamed-yahya1?tab=followers"><img src="https://img.shields.io/github/followers/mohamed-yahya1?label=Followers&color=00E5FF&style=for-the-badge&logo=github" alt="Followers" /></a>
+  <a href="https://github.com/mohamed-yahya1?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-9-A855F7?style=for-the-badge&logo=github" alt="Public Repos" /></a>
+  <img src="https://img.shields.io/badge/Contributions-914%2Fyr-FFB800?style=for-the-badge&logo=git" alt="Contributions" />
+</p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Tech stack: React,css, JavaScript, HTML5, C#, .NET, SQL Server, Python, Networking,mysql" width="100%"></picture></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/divider-dark.svg"><img src="profile/animated/divider-light.svg" alt="Animated neon divider" width="100%"></picture>
+</p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 412 commits, 37 PRs, 9 issues, 14 stars, 12 repos" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Languages: JavaScript 38%, Python 24%, HTML 18%, Other 20%" width="49%"></picture></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/terminal-dark.svg"><img src="profile/animated/terminal-light.svg" alt="About me — Live animated terminal" width="100%"></picture>
+</p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution streak: 747 contributions, current streak 1 days, longest streak 9 days" width="100%"></picture></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/stack-dark.svg"><img src="profile/animated/stack-light.svg" alt="Animated tech stack marquee: React, JavaScript, TypeScript, HTML5, CSS3, C#, .NET, SQL Server, MySQL, Python, C++, Networking, AI/ML" width="100%"></picture>
+</p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-head-dark.svg"><img src="profile/cards/projects-head-light.svg" alt="Projects" width="100%"></picture></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/divider-dark.svg"><img src="profile/animated/divider-light.svg" alt="Animated neon divider" width="100%"></picture>
+</p>
 
-<p align="center"><a href="https://github.com/mohamed-yahya1"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" alt="TODO-repo-1: TODO: one sentence about this repo. (JavaScript)" width="49%"></picture></a> <a href="https://github.com/mohamed-yahya1"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" alt="TODO-repo-2: TODO: one sentence about this repo. (JavaScript)" width="49%"></picture></a></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/stats-dark.svg"><img src="profile/animated/stats-light.svg" alt="GitHub stats: 914 contributions, 37 repos, 14d longest streak" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/languages-dark.svg"><img src="profile/animated/languages-light.svg" alt="Top public languages breakdown" width="49%"></picture>
+</p>
 
-<p align="center"><a href="https://github.com/mohamed-yahya1"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" alt="TODO-repo-3: TODO: one sentence about this repo. (Python)" width="49%"></picture></a> <a href="https://github.com/mohamed-yahya1"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" alt="TODO-repo-4: TODO: one sentence about this repo. (JavaScript)" width="49%"></picture></a></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/contrib-dark.svg"><img src="profile/animated/contrib-light.svg" alt="Real animated contribution heatmap with snake orb — 914 contributions" width="100%"></picture>
+</p>
 
-<p align="center"><a href="https://instagram.com/m.mahmoud4671"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="Link: Instagram" width="23%"></picture></a> <a href="https://github.com/mohamed-yahya1"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="Link: GitHub" width="23%"></picture></a> <a href="https://www.linkedin.com/in/mohamed-mahmoud-807ab2266"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="Link: LinkedIn" width="23%"></picture></a> <a href="mailto:mohamed.m.yahya12@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" alt="Link: Email" width="23%"></picture></a></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/divider-dark.svg"><img src="profile/animated/divider-light.svg" alt="Animated neon divider" width="100%"></picture>
+</p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="git push origin main: Everything up-to-date" width="100%"></picture></p>
+<h2 align="center">Featured Projects</h2>
+
+<p align="center">
+  <a href="https://github.com/mohamed-yahya1/-Faculty-Data-Management-System-Project-C-"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/project-1-dark.svg"><img src="profile/animated/project-1-light.svg" alt="Faculty Data Management" width="49%"></picture></a>
+  <a href="https://github.com/mohamed-yahya1/load-page"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/project-2-dark.svg"><img src="profile/animated/project-2-light.svg" alt="Load Page" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mohamed-yahya1/fylo-data-storage"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/project-3-dark.svg"><img src="profile/animated/project-3-light.svg" alt="Fylo Data Storage" width="49%"></picture></a>
+  <a href="https://github.com/mohamed-yahya1/Results-summary"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/project-4-dark.svg"><img src="profile/animated/project-4-light.svg" alt="Results Summary" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/divider-dark.svg"><img src="profile/animated/divider-light.svg" alt="Animated neon divider" width="100%"></picture>
+</p>
+
+<h2 align="center">Connect With Me</h2>
+
+<p align="center">
+  <a href="https://instagram.com/m.mahmoud4671"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/social-instagram-dark.svg"><img src="profile/animated/social-instagram-light.svg" alt="Instagram" width="23%"></picture></a>
+  <a href="https://github.com/mohamed-yahya1"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/social-github-dark.svg"><img src="profile/animated/social-github-light.svg" alt="GitHub" width="23%"></picture></a>
+  <a href="https://www.linkedin.com/in/mohamed-mahmoud-807ab2266"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/social-linkedin-dark.svg"><img src="profile/animated/social-linkedin-light.svg" alt="LinkedIn" width="23%"></picture></a>
+  <a href="mailto:mohamed.m.yahya12@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/social-email-dark.svg"><img src="profile/animated/social-email-light.svg" alt="Email" width="23%"></picture></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohamed-yahya1/mohamed-yahya1/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohamed-yahya1/mohamed-yahya1/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/mohamed-yahya1/mohamed-yahya1/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/footer-dark.svg"><img src="profile/animated/footer-light.svg" alt="Animated wave footer — Thanks for visiting!" width="100%"></picture>
+</p>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Animated Terminal About Me">
+  <defs>
+    <clipPath id="termClip"><rect width="1200" height="300" rx="18"/></clipPath>
+    <linearGradient id="tbarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D91432"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <style>
+      .scan { animation: scan 5s linear infinite; }
+      .blink { animation: bl 1s steps(2, start) infinite; }
+      @keyframes scan { from { transform: translateY(0); } to { transform: translateY(256px); } }
+      @keyframes bl { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+  <g clip-path="url(#termClip)">
+    <rect width="1200" height="300" fill="#FFFFFF"/>
+    <rect width="1200" height="44" fill="#F8E5DF"/>
+    <line x1="0" y1="44" x2="1200" y2="44" stroke="#EFCFC9" stroke-width="1.2"/>
+    <circle cx="28" cy="22" r="6.5" fill="#FF5F56"/>
+    <circle cx="50" cy="22" r="6.5" fill="#FFBD2E"/>
+    <circle cx="72" cy="22" r="6.5" fill="#27C93F"/>
+    <text x="600" y="27" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#6E5255">mohamed-yahya1 — zsh — live session</text>
+    <g transform="translate(1078,12)">
+      <circle cx="8" cy="10" r="4" fill="#059669">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="20" y="14" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#059669">ACTIVE</text>
+    </g>
+
+    <!-- Subtle moving scanline -->
+    <rect class="scan" x="0" y="44" width="1200" height="3" fill="#0284C7" opacity="0.16"/>
+
+    
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.050;0.080;0.920;0.98;1" dur="14.0s" repeatCount="indefinite"/>
+          <text x="36" y="92" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#059669">mohamed@egypt:~$ <tspan fill="#1E0B0E">whoami</tspan></text>
+          <text x="380" y="92" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="600" fill="#0284C7">&#x2192; Mohamed Mahmoud (@mohamed-yahya1)</text>
+        </g>
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.160;0.190;0.920;0.98;1" dur="14.0s" repeatCount="indefinite"/>
+          <text x="36" y="130" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#059669">mohamed@egypt:~$ <tspan fill="#1E0B0E">cat role.txt</tspan></text>
+          <text x="380" y="130" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="600" fill="#EA580C">&#x2192; CS Student | Full-Stack Developer | AI Enthusiast</text>
+        </g>
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.270;0.300;0.920;0.98;1" dur="14.0s" repeatCount="indefinite"/>
+          <text x="36" y="168" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#059669">mohamed@egypt:~$ <tspan fill="#1E0B0E">cat stack.json</tspan></text>
+          <text x="380" y="168" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="600" fill="#D97706">&#x2192; React · JS · TS · C#/.NET · SQL Server · Python · C++</text>
+        </g>
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.380;0.410;0.920;0.98;1" dur="14.0s" repeatCount="indefinite"/>
+          <text x="36" y="206" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#059669">mohamed@egypt:~$ <tspan fill="#1E0B0E">cat focus.md</tspan></text>
+          <text x="380" y="206" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="600" fill="#059669">&#x2192; Building fast web apps, smart tools &amp; interactive UIs</text>
+        </g>
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.490;0.520;0.920;0.98;1" dur="14.0s" repeatCount="indefinite"/>
+          <text x="36" y="244" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#059669">mohamed@egypt:~$ <tspan fill="#1E0B0E">echo $STATUS</tspan></text>
+          <text x="380" y="244" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="600" fill="#7C3AED">&#x2192; Always learning, experimenting &amp; shipping code &#x1F680;</text>
+        </g>
+
+    <!-- Prompt cursor line -->
+    <text x="36" y="276" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#059669">mohamed@egypt:~$ <tspan class="blink" fill="#D91432">&#x2588;</tspan></text>
+    <text x="1164" y="276" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#6E5255">Cairo, Egypt · UTC+2</text>
+    <rect x="0" y="296" width="1200" height="4" fill="url(#tbarGrad)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="none" stroke="#EFCFC9" stroke-width="1.5"/>
+</svg>

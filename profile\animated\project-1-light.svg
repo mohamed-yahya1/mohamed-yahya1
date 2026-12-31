@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 170" width="585" height="170" role="img" aria-label="Faculty Data Management">
+  <defs>
+    <clipPath id="pc0"><rect width="585" height="170" rx="18"/></clipPath>
+    <linearGradient id="pg0" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#D91432"/>
+    </linearGradient>
+    <linearGradient id="psh0" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .pb0 { stroke-dasharray: 120 1420; animation: pbmove 5.5s linear infinite; }
+      @keyframes pbmove { from { stroke-dashoffset: 1540; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <g clip-path="url(#pc0)">
+    <rect width="585" height="170" fill="#FFFFFF"/>
+    <!-- Top color bar -->
+    <rect x="0" y="0" width="585" height="4" fill="url(#pg0)"/>
+    <!-- Floating corner accent ring -->
+    <circle cx="536" cy="40" r="18" fill="none" stroke="#A855F7" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5">
+      <animateTransform attributeName="transform" type="rotate" from="0 536 40" to="360 536 40" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="536" cy="40" r="4.5" fill="#A855F7">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" begin="0.0s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Repo Icon & Title -->
+    <text x="26" y="46" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#A855F7" letter-spacing="1.2">PUBLIC REPO · C++</text>
+    <text x="26" y="76" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="22" font-weight="900" fill="#1E0B0E">Faculty Data Management</text>
+    <text x="26" y="102" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="14" fill="#6E5255">Student &amp; course record management system built with C++.</text>
+
+    <rect x="26" y="122" width="47" height="24" rx="12" fill="#FFF1EC" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/><text x="49.7" y="138" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#6E5255">C++</text><rect x="81.4" y="122" width="47" height="24" rx="12" fill="#FFF1EC" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/><text x="105.1" y="138" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#6E5255">OOP</text><rect x="136.8" y="122" width="102" height="24" rx="12" fill="#FFF1EC" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/><text x="187.8" y="138" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#6E5255">CLI System</text>
+
+    <text x="559" y="138" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="800" fill="#A855F7">View &#x2192;</text>
+
+    <!-- Shimmer -->
+    <rect x="-180" y="0" width="130" height="170" fill="url(#psh0)" transform="skewX(-18)">
+      <animate attributeName="x" values="-180;760;760" keyTimes="0;0.35;1" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="583" height="168" rx="18" fill="none" stroke="#EFCFC9" stroke-width="1.5"/>
+  <rect class="pb0" x="1" y="1" width="583" height="168" rx="18" fill="none" stroke="url(#pg0)" stroke-width="2.4"/>
+</svg>

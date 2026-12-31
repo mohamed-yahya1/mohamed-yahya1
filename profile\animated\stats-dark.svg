@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 258" width="585" height="258" role="img" aria-label="GitHub Stats Card">
+  <defs>
+    <linearGradient id="sg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E4D"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <style>
+      .sbeam { stroke-dasharray: 140 1600; animation: sb 6s linear infinite; }
+      @keyframes sb { from { stroke-dashoffset: 1740; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <rect width="585" height="258" rx="18" fill="#130A0D"/>
+  <rect x="1" y="1" width="583" height="256" rx="18" fill="none" stroke="#321A20" stroke-width="1.5"/>
+  <rect class="sbeam" x="1" y="1" width="583" height="256" rx="18" fill="none" stroke="url(#sg)" stroke-width="2.2"/>
+  <text x="24" y="38" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="800" fill="#FF2E4D" letter-spacing="1.6">&#x1F4CA; GITHUB METRICS</text>
+  <text x="561" y="38" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#B59A9E">LIVE SNAPSHOT · 2026</text>
+  
+        <g transform="translate(22,66)">
+          <rect width="264" height="78" rx="14" fill="#1B0F13" stroke="#321A20" stroke-width="1.2"/>
+          <circle cx="42" cy="39" r="23" fill="none" stroke="#321A20" stroke-width="5"/>
+          <circle cx="42" cy="39" r="23" fill="none" stroke="#FF2E4D" stroke-width="5" stroke-linecap="round"
+                  stroke-dasharray="144.5" stroke-dashoffset="144.5" transform="rotate(-90 42 39)">
+            <animate attributeName="stroke-dashoffset"
+                     values="144.5;17.3;17.3;144.5"
+                     keyTimes="0;0.25;0.85;1" dur="7s" begin="0.00s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="42" cy="39" r="6" fill="#FF2E4D">
+            <animate attributeName="r" values="4.5;7.5;4.5" dur="2.2s" begin="0.00s" repeatCount="indefinite"/>
+          </circle>
+          <text x="80" y="29" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#B59A9E" letter-spacing="1">CONTRIBUTIONS</text>
+          <text x="80" y="55" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="26" font-weight="900" fill="#FFF4F2">914</text>
+          <text x="250" y="55" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#FF2E4D">last 365 days</text>
+        </g>
+        <g transform="translate(298,66)">
+          <rect width="264" height="78" rx="14" fill="#1B0F13" stroke="#321A20" stroke-width="1.2"/>
+          <circle cx="42" cy="39" r="23" fill="none" stroke="#321A20" stroke-width="5"/>
+          <circle cx="42" cy="39" r="23" fill="none" stroke="#00E5FF" stroke-width="5" stroke-linecap="round"
+                  stroke-dasharray="144.5" stroke-dashoffset="144.5" transform="rotate(-90 42 39)">
+            <animate attributeName="stroke-dashoffset"
+                     values="144.5;31.8;31.8;144.5"
+                     keyTimes="0;0.25;0.85;1" dur="7s" begin="0.35s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="42" cy="39" r="6" fill="#00E5FF">
+            <animate attributeName="r" values="4.5;7.5;4.5" dur="2.2s" begin="0.40s" repeatCount="indefinite"/>
+          </circle>
+          <text x="80" y="29" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#B59A9E" letter-spacing="1">REPOSITORIES</text>
+          <text x="80" y="55" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="26" font-weight="900" fill="#FFF4F2">37</text>
+          <text x="250" y="55" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#00E5FF">9 public</text>
+        </g>
+        <g transform="translate(22,158)">
+          <rect width="264" height="78" rx="14" fill="#1B0F13" stroke="#321A20" stroke-width="1.2"/>
+          <circle cx="42" cy="39" r="23" fill="none" stroke="#321A20" stroke-width="5"/>
+          <circle cx="42" cy="39" r="23" fill="none" stroke="#FFB800" stroke-width="5" stroke-linecap="round"
+                  stroke-dasharray="144.5" stroke-dashoffset="144.5" transform="rotate(-90 42 39)">
+            <animate attributeName="stroke-dashoffset"
+                     values="144.5;40.5;40.5;144.5"
+                     keyTimes="0;0.25;0.85;1" dur="7s" begin="0.70s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="42" cy="39" r="6" fill="#FFB800">
+            <animate attributeName="r" values="4.5;7.5;4.5" dur="2.2s" begin="0.80s" repeatCount="indefinite"/>
+          </circle>
+          <text x="80" y="29" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#B59A9E" letter-spacing="1">LONGEST STREAK</text>
+          <text x="80" y="55" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="26" font-weight="900" fill="#FFF4F2">14d</text>
+          <text x="250" y="55" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#FFB800">now: 1d</text>
+        </g>
+        <g transform="translate(298,158)">
+          <rect width="264" height="78" rx="14" fill="#1B0F13" stroke="#321A20" stroke-width="1.2"/>
+          <circle cx="42" cy="39" r="23" fill="none" stroke="#321A20" stroke-width="5"/>
+          <circle cx="42" cy="39" r="23" fill="none" stroke="#00F5A0" stroke-width="5" stroke-linecap="round"
+                  stroke-dasharray="144.5" stroke-dashoffset="144.5" transform="rotate(-90 42 39)">
+            <animate attributeName="stroke-dashoffset"
+                     values="144.5;54.9;54.9;144.5"
+                     keyTimes="0;0.25;0.85;1" dur="7s" begin="1.05s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="42" cy="39" r="6" fill="#00F5A0">
+            <animate attributeName="r" values="4.5;7.5;4.5" dur="2.2s" begin="1.20s" repeatCount="indefinite"/>
+          </circle>
+          <text x="80" y="29" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#B59A9E" letter-spacing="1">PUBLIC PRs</text>
+          <text x="80" y="55" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="26" font-weight="900" fill="#FFF4F2">1</text>
+          <text x="250" y="55" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#00F5A0">31 pub commits</text>
+        </g>
+</svg>

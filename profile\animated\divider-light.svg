@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="1200" height="36" role="img" aria-label="Animated divider">
+  <defs>
+    <linearGradient id="dl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D91432" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D91432" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="dr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="18" x2="1180" y2="18" stroke="#EFCFC9" stroke-width="1.5"/>
+  <rect x="-220" y="16.5" width="260" height="3" rx="1.5" fill="url(#dl)">
+    <animate attributeName="x" values="-260;1240" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1200" y="16.5" width="260" height="3" rx="1.5" fill="url(#dr)">
+    <animate attributeName="x" values="1240;-260" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(600,18)">
+    <rect x="-7" y="-7" width="14" height="14" rx="2" fill="#D91432" transform="rotate(45)">
+      <animateTransform attributeName="transform" type="rotate" values="45;225;405" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <circle r="11" fill="none" stroke="#0284C7" stroke-width="1.5" opacity="0.7">
+      <animate attributeName="r" values="8;16;8" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;0.1;0.85" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

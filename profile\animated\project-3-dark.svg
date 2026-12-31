@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 170" width="585" height="170" role="img" aria-label="Fylo Data Storage">
+  <defs>
+    <clipPath id="pc2"><rect width="585" height="170" rx="18"/></clipPath>
+    <linearGradient id="pg2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FF2E4D"/>
+    </linearGradient>
+    <linearGradient id="psh2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .pb2 { stroke-dasharray: 120 1420; animation: pbmove 6.9s linear infinite; }
+      @keyframes pbmove { from { stroke-dashoffset: 1540; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <g clip-path="url(#pc2)">
+    <rect width="585" height="170" fill="#130A0D"/>
+    <!-- Top color bar -->
+    <rect x="0" y="0" width="585" height="4" fill="url(#pg2)"/>
+    <!-- Floating corner accent ring -->
+    <circle cx="536" cy="40" r="18" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5">
+      <animateTransform attributeName="transform" type="rotate" from="0 536 40" to="360 536 40" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="536" cy="40" r="4.5" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Repo Icon & Title -->
+    <text x="26" y="46" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="1.2">PUBLIC REPO · CSS</text>
+    <text x="26" y="76" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="22" font-weight="900" fill="#FFF4F2">Fylo Data Storage</text>
+    <text x="26" y="102" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="14" fill="#B59A9E">Responsive dark-themed storage dashboard card with crisp CSS layout.</text>
+
+    <rect x="26" y="122" width="55" height="24" rx="12" fill="#1B0F13" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/><text x="53.6" y="138" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#B59A9E">CSS3</text><rect x="89.2" y="122" width="102" height="24" rx="12" fill="#1B0F13" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/><text x="140.2" y="138" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#B59A9E">Responsive</text><rect x="199.2" y="122" width="71" height="24" rx="12" fill="#1B0F13" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/><text x="234.6" y="138" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#B59A9E">Design</text>
+
+    <text x="559" y="138" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="800" fill="#38BDF8">View &#x2192;</text>
+
+    <!-- Shimmer -->
+    <rect x="-180" y="0" width="130" height="170" fill="url(#psh2)" transform="skewX(-18)">
+      <animate attributeName="x" values="-180;760;760" keyTimes="0;0.35;1" dur="8.3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="583" height="168" rx="18" fill="none" stroke="#321A20" stroke-width="1.5"/>
+  <rect class="pb2" x="1" y="1" width="583" height="168" rx="18" fill="none" stroke="url(#pg2)" stroke-width="2.4"/>
+</svg>

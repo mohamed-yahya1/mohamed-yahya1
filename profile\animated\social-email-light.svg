@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278 66" width="278" height="66" role="img" aria-label="EMAIL">
+  <defs>
+    <clipPath id="sc3"><rect width="278" height="66" rx="15"/></clipPath>
+    <linearGradient id="scg3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00C896"/>
+      <stop offset="100%" stop-color="#FFB800"/>
+    </linearGradient>
+    <style>
+      .sbb3 { stroke-dasharray: 85 600; animation: sbm 4.5s linear infinite; }
+      @keyframes sbm { from { stroke-dashoffset: 685; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <g clip-path="url(#sc3)">
+    <rect width="278" height="66" fill="#FFFFFF"/>
+    <circle cx="34" cy="33" r="15" fill="url(#scg3)" opacity="0.2"/>
+    <circle cx="34" cy="33" r="7" fill="url(#scg3)">
+      <animate attributeName="r" values="6;8.5;6" dur="2.1s" begin="1.05s" repeatCount="indefinite"/>
+    </circle>
+    <text x="62" y="29" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="800" fill="#1E0B0E" letter-spacing="1.2">EMAIL</text>
+    <text x="62" y="48" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#6E5255">mohamed.m.yahya12</text>
+    <text x="256" y="38" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="800" fill="#00C896">&#x2197;</text>
+  </g>
+  <rect x="1" y="1" width="276" height="64" rx="15" fill="none" stroke="#EFCFC9" stroke-width="1.3"/>
+  <rect class="sbb3" x="1" y="1" width="276" height="64" rx="15" fill="none" stroke="url(#scg3)" stroke-width="2.2"/>
+</svg>
