@@ -85,6 +85,11 @@
   ],
   "links": [
     {
+      "label": "Portfolio",
+      "url": "https://m-mahmoud.vercel.app/",
+      "icon": "vercel"
+    },
+    {
       "label": "Instagram",
       "url": "https://instagram.com/m.mahmoud4671",
       "icon": "instagram"

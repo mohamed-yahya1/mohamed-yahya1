@@ -14,6 +14,8 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 USERNAME = os.environ.get("GITHUB_USER", "mohamed-yahya1")
+PORTFOLIO_URL = "https://m-mahmoud.vercel.app/"
+PORTFOLIO_DOMAIN = "m-mahmoud.vercel.app"
 
 GRAPHQL_QUERY = """
 query($login: String!) {
@@ -1040,6 +1042,56 @@ def make_social(label: str, sub: str, c1: str, c2: str, idx: int, theme_name: st
 
 
 # ---------------------------------------------------------
+# 11b. ANIMATED PORTFOLIO CTA BANNER (1200 x 88)
+# ---------------------------------------------------------
+def make_portfolio_cta(theme_name: str) -> str:
+    t = THEMES[theme_name]
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 88" width="1200" height="88" role="img" aria-label="Visit Mohamed Mahmoud Portfolio — {PORTFOLIO_DOMAIN}">
+  <defs>
+    <clipPath id="pfClip"><rect width="1200" height="88" rx="16"/></clipPath>
+    <linearGradient id="pfGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{t["accent"]}">
+        <animate attributeName="stop-color" values="{t["accent"]};{t["cyan"]};{t["purple"]};{t["accent"]}" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="{t["purple"]}">
+        <animate attributeName="stop-color" values="{t["purple"]};{t["gold"]};{t["accent"]};{t["purple"]}" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="{t["cyan"]}">
+        <animate attributeName="stop-color" values="{t["cyan"]};{t["accent"]};{t["gold"]};{t["cyan"]}" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="pfSh" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .pfbeam {{ stroke-dasharray: 220 2400; animation: pfb 5.5s linear infinite; }}
+      @keyframes pfb {{ from {{ stroke-dashoffset: 2620; }} to {{ stroke-dashoffset: 0; }} }}
+    </style>
+  </defs>
+  <g clip-path="url(#pfClip)">
+    <rect width="1200" height="88" fill="{t["card"]}"/>
+    <circle cx="48" cy="44" r="22" fill="url(#pfGrad)" opacity="0.18"/>
+    <circle cx="48" cy="44" r="10" fill="url(#pfGrad)">
+      <animate attributeName="r" values="8.5;12;8.5" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="88" y="39" font-family="{FONT_MONO}" font-size="11.5" font-weight="800" fill="{t["cyan"]}" letter-spacing="1.8">&#x1F310; LIVE PORTFOLIO · EXPLORE MY WORK</text>
+    <text x="88" y="64" font-family="{FONT_SANS}" font-size="22" font-weight="900" fill="{t["text"]}">{PORTFOLIO_DOMAIN}</text>
+    <g transform="translate(960,24)">
+      <rect width="212" height="40" rx="20" fill="url(#pfGrad)"/>
+      <text x="106" y="25.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="13.5" font-weight="800" fill="#0C0709" letter-spacing="1">VISIT SITE &#x2197;</text>
+    </g>
+    <rect x="-220" y="0" width="180" height="88" fill="url(#pfSh)" transform="skewX(-20)">
+      <animate attributeName="x" values="-220;1420;1420" keyTimes="0;0.38;1" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="1198" height="86" rx="16" fill="none" stroke="{t["border"]}" stroke-width="1.5"/>
+  <rect class="pfbeam" x="1" y="1" width="1198" height="86" rx="16" fill="none" stroke="url(#pfGrad)" stroke-width="2.6"/>
+</svg>'''
+
+
+# ---------------------------------------------------------
 # 12. ANIMATED WAVE FOOTER (1200 x 135)
 # ---------------------------------------------------------
 def make_footer(s: dict, theme_name: str) -> str:
@@ -1108,6 +1160,7 @@ def build_readme(s: dict) -> str:
 </p>
 
 <p align="center">
+  <a href="{PORTFOLIO_URL}"><img src="https://img.shields.io/badge/Portfolio-{PORTFOLIO_DOMAIN.replace('-', '--')}-00E5FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <img src="https://komarev.com/ghpvc/?username={USERNAME}&label=Profile%20Views&color=FF2E4D&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/{USERNAME}?tab=followers"><img src="https://img.shields.io/github/followers/{USERNAME}?label=Followers&color=00E5FF&style=for-the-badge&logo=github" alt="Followers" /></a>
   <a href="https://github.com/{USERNAME}?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-{s['public_repos']}-A855F7?style=for-the-badge&logo=github" alt="Public Repos" /></a>
@@ -1178,6 +1231,10 @@ def build_readme(s: dict) -> str:
 <h2 align="center">Connect With Me</h2>
 
 <p align="center">
+  <a href="{PORTFOLIO_URL}">{pic("portfolio", f"Visit Portfolio — {PORTFOLIO_DOMAIN}", "100%")}</a>
+</p>
+
+<p align="center">
   <a href="https://instagram.com/m.mahmoud4671">{pic("social-instagram", "Instagram", "23%")}</a>
   <a href="https://github.com/mohamed-yahya1">{pic("social-github", "GitHub", "23%")}</a>
   <a href="https://www.linkedin.com/in/mohamed-mahmoud-807ab2266">{pic("social-linkedin", "LinkedIn", "23%")}</a>
@@ -1244,6 +1301,7 @@ def main():
         files[f"profile/animated/languages-{th}.svg"] = make_languages(s, th)
         files[f"profile/animated/trophies-{th}.svg"] = make_trophies(s, th)
         files[f"profile/animated/quote-{th}.svg"] = make_quote(s, th)
+        files[f"profile/animated/portfolio-{th}.svg"] = make_portfolio_cta(th)
         files[f"profile/animated/footer-{th}.svg"] = make_footer(s, th)
         for i, p in enumerate(PROJECTS):
             files[f"profile/animated/{p['file']}-{th}.svg"] = make_project_card(p, i, th)

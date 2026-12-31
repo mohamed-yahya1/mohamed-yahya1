@@ -3,10 +3,11 @@
 </p>
 
 <p align="center">
+  <a href="https://m-mahmoud.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-m--mahmoud.vercel.app-00E5FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <img src="https://komarev.com/ghpvc/?username=mohamed-yahya1&label=Profile%20Views&color=FF2E4D&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/mohamed-yahya1?tab=followers"><img src="https://img.shields.io/github/followers/mohamed-yahya1?label=Followers&color=00E5FF&style=for-the-badge&logo=github" alt="Followers" /></a>
   <a href="https://github.com/mohamed-yahya1?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-9-A855F7?style=for-the-badge&logo=github" alt="Public Repos" /></a>
-  <img src="https://img.shields.io/badge/Contributions-917%2Fyr-FFB800?style=for-the-badge&logo=git" alt="Contributions" />
+  <img src="https://img.shields.io/badge/Contributions-914%2Fyr-FFB800?style=for-the-badge&logo=git" alt="Contributions" />
 </p>
 
 <p align="center">
@@ -30,7 +31,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/stats-dark.svg"><img src="profile/animated/stats-light.svg" alt="GitHub stats: 917 contributions, 37 repos, 17d longest streak" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/stats-dark.svg"><img src="profile/animated/stats-light.svg" alt="GitHub stats: 914 contributions, 37 repos, 14d longest streak" width="49%"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/languages-dark.svg"><img src="profile/animated/languages-light.svg" alt="Top public languages breakdown" width="49%"></picture>
 </p>
 
@@ -71,6 +72,10 @@
 </p>
 
 <h2 align="center">Connect With Me</h2>
+
+<p align="center">
+  <a href="https://m-mahmoud.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/portfolio-dark.svg"><img src="profile/animated/portfolio-light.svg" alt="Visit Portfolio — m-mahmoud.vercel.app" width="100%"></picture></a>
+</p>
 
 <p align="center">
   <a href="https://instagram.com/m.mahmoud4671"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/social-instagram-dark.svg"><img src="profile/animated/social-instagram-light.svg" alt="Instagram" width="23%"></picture></a>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 88" width="1200" height="88" role="img" aria-label="Visit Mohamed Mahmoud Portfolio — m-mahmoud.vercel.app">
+  <defs>
+    <clipPath id="pfClip"><rect width="1200" height="88" rx="16"/></clipPath>
+    <linearGradient id="pfGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D91432">
+        <animate attributeName="stop-color" values="#D91432;#0284C7;#7C3AED;#D91432" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#7C3AED">
+        <animate attributeName="stop-color" values="#7C3AED;#D97706;#D91432;#7C3AED" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#0284C7">
+        <animate attributeName="stop-color" values="#0284C7;#D91432;#D97706;#0284C7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="pfSh" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .pfbeam { stroke-dasharray: 220 2400; animation: pfb 5.5s linear infinite; }
+      @keyframes pfb { from { stroke-dashoffset: 2620; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <g clip-path="url(#pfClip)">
+    <rect width="1200" height="88" fill="#FFFFFF"/>
+    <circle cx="48" cy="44" r="22" fill="url(#pfGrad)" opacity="0.18"/>
+    <circle cx="48" cy="44" r="10" fill="url(#pfGrad)">
+      <animate attributeName="r" values="8.5;12;8.5" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="88" y="39" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="800" fill="#0284C7" letter-spacing="1.8">&#x1F310; LIVE PORTFOLIO · EXPLORE MY WORK</text>
+    <text x="88" y="64" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="22" font-weight="900" fill="#1E0B0E">m-mahmoud.vercel.app</text>
+    <g transform="translate(960,24)">
+      <rect width="212" height="40" rx="20" fill="url(#pfGrad)"/>
+      <text x="106" y="25.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="800" fill="#0C0709" letter-spacing="1">VISIT SITE &#x2197;</text>
+    </g>
+    <rect x="-220" y="0" width="180" height="88" fill="url(#pfSh)" transform="skewX(-20)">
+      <animate attributeName="x" values="-220;1420;1420" keyTimes="0;0.38;1" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="1198" height="86" rx="16" fill="none" stroke="#EFCFC9" stroke-width="1.5"/>
+  <rect class="pfbeam" x="1" y="1" width="1198" height="86" rx="16" fill="none" stroke="url(#pfGrad)" stroke-width="2.6"/>
+</svg>
