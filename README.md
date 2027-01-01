@@ -7,7 +7,7 @@
   <img src="https://komarev.com/ghpvc/?username=mohamed-yahya1&label=Profile%20Views&color=FF2E4D&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/mohamed-yahya1?tab=followers"><img src="https://img.shields.io/github/followers/mohamed-yahya1?label=Followers&color=00E5FF&style=for-the-badge&logo=github" alt="Followers" /></a>
   <a href="https://github.com/mohamed-yahya1?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-9-A855F7?style=for-the-badge&logo=github" alt="Public Repos" /></a>
-  <img src="https://img.shields.io/badge/Contributions-918%2Fyr-FFB800?style=for-the-badge&logo=git" alt="Contributions" />
+  <img src="https://img.shields.io/badge/Contributions-925%2Fyr-FFB800?style=for-the-badge&logo=git" alt="Contributions" />
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/stats-dark.svg"><img src="profile/animated/stats-light.svg" alt="GitHub stats: 918 contributions, 37 repos, 14d longest streak" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/stats-dark.svg"><img src="profile/animated/stats-light.svg" alt="GitHub stats: 925 contributions, 38 repos, 14d longest streak" width="49%"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/animated/languages-dark.svg"><img src="profile/animated/languages-light.svg" alt="Top public languages breakdown" width="49%"></picture>
 </p>
 
