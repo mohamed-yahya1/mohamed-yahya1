@@ -24,7 +24,7 @@
           <text x="48" y="63" text-anchor="middle" font-size="20">&#x26A1;</text>
           <text x="90" y="38" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="800" fill="#B59A9E" letter-spacing="1.2">CONTRIBS</text>
           <text x="90" y="69" font-family="'Segoe UI', 'Ubuntu', system-ui, -apple-system, sans-serif" font-size="28" font-weight="900" fill="#FF2E4D">S</text>
-          <text x="90" y="90" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#FFF4F2">925 / yr</text>
+          <text x="90" y="90" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#FFF4F2">928 / yr</text>
         </g>
         <g transform="translate(258,60)">
           <rect width="216" height="110" rx="16" fill="#1B0F13" stroke="#FFB800" stroke-opacity="0.45" stroke-width="1.4"/>
